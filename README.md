@@ -201,6 +201,32 @@ Trabajar en los equipos definidos y entregar un documento PDF con las URL de los
 
 ---
 
+## RAMAS DEL REPOSITORIO
+
+Este repositorio contiene las siguientes ramas para organizar el desarrollo de cada ejercicio:
+
+| Rama | Descripción |
+|------|-------------|
+| **main** | Rama principal. Contiene la guía del taller y la documentación general. |
+| **ejercicioI** | Contiene la solución para la Parte I: Extensión del programa de envío de paquetes agregando un nuevo plugin para Argentina. |
+| **ejercicioII** | Contiene la solución para la Parte II: Implementación de una versión Microkernel para reportes (HTML y JSON). |
+| **ejercicioIII** | Contiene la solución para la Parte III: Incorporación de Pipelines en el Microkernel con múltiples etapas de procesamiento. |
+
+### Cómo trabajar con las ramas
+
+Para cambiar a una rama específica y revisar la solución de un ejercicio:
+
+```bash
+git checkout ejercicioI      # Para revisar la solución del ejercicio I
+git checkout ejercicioII     # Para revisar la solución del ejercicio II
+git checkout ejercicioIII    # Para revisar la solución del ejercicio III
+git checkout main            # Para volver a la rama principal
+```
+
+Cada rama contiene la implementación completa con el código fuente, pom.xml con las dependencias necesarias, y evidencia de la ejecución del programa (pantallazos).
+
+---
+
 ## RÚBRICA DE EVALUACIÓN
 
 | Criterio | Desempeño | Nota |
@@ -230,8 +256,53 @@ Trabajar en los equipos definidos y entregar un documento PDF con las URL de los
 
 ## Estructura del Proyecto
 
-- `README.md`: Este archivo de documentación.
-- [Otros archivos o carpetas según los ejercicios].
+La estructura del repositorio varía según la rama. En la **rama main** encontrarás:
+
+- `README.md`: Este archivo con la documentación general del taller.
+- `.git/`: Directorio de control de versiones Git.
+
+### Estructura por rama:
+
+#### **ejercicioI** - Extensión de envío de paquetes
+```
+ejercicioI/
+├── core/                      # Núcleo con PluginManager
+├── common/                    # Interfaces y clases compartidas
+├── plugin-colombia/           # Plugin para Colombia
+├── plugin-mexico/             # Plugin para México
+├── plugin-argentina/          # Plugin nuevo para Argentina
+├── pom.xml                   # POM padre del proyecto
+└── README.md                 # Documentación específica
+```
+
+#### **ejercicioII** - Microkernel para reportes
+```
+artiFactId/
+├── common/                    # Clase Appointment e IReportPlugin
+├── core/                      # ReportPluginManager, AppointmentService, ReportService
+├── report-html-plugin/        # Generador de reportes HTML
+├── report-json-plugin/        # Generador de reportes JSON
+├── pom.xml                   # POM padre del proyecto
+└── README.md                 # Documentación específica
+```
+
+#### **ejercicioIII** - Pipelines en Microkernel
+```
+ejercicioIII/
+├── common/                    # Clases y interfaces compartidas
+├── core/                      # Núcleo con pipeline y servicios
+├── report-html-plugin/        # Generador de reportes HTML
+├── report-json-plugin/        # Generador de reportes JSON
+├── stages/                    # Etapas del pipeline
+│   ├── ValidationStage
+│   ├── CedulaFormatter
+│   ├── TransformCamelCaseNameStage
+│   ├── TransformCamelCaseDoctorStage
+│   ├── TransformDateStage
+│   └── PluginStage
+├── pom.xml                   # POM padre del proyecto
+└── README.md                 # Documentación específica
+```
 
 ---
 
