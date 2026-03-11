@@ -1,0 +1,11 @@
+co\unicauca\microkernel\core\pipeline\stages\TransformCamelCaseDoctorStage.class
+co\unicauca\microkernel\core\plugin\manager\ReportPluginManager.class
+co\unicauca\microkernel\core\pipeline\stages\PluginStage.class
+co\unicauca\microkernel\core\pipeline\stages\TransformDateStage.class
+co\unicauca\microkernel\core\services\AppointmentService.class
+co\unicauca\microkernel\core\pipeline\stages\TransformCamelCaseNameStage.class
+co\unicauca\microkernel\core\pipeline\ReportPipeline.class
+co\unicauca\microkernel\core\pipeline\stages\CedulaFormatter.class
+co\unicauca\microkernel\core\pipeline\stages\ValidationStage.class
+co\unicauca\microkernel\core\app\Application.class
+co\unicauca\microkernel\core\services\ReportService.class

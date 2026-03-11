@@ -1,0 +1,11 @@
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\app\Application.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\ReportPipeline.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\stages\CedulaFormatter.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\stages\PluginStage.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\stages\TransformCamelCaseDoctorStage.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\stages\TransformCamelCaseNameStage.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\stages\TransformDateStage.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\pipeline\stages\ValidationStage.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\plugin\manager\ReportPluginManager.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\services\AppointmentService.java
+C:\Users\Andres\Downloads\PipeLine-MicroKernel\artiFactId\artifactId-core\src\main\java\co\unicauca\microkernel\core\services\ReportService.java
